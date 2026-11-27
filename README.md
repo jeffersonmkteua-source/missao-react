@@ -1,16 +1,40 @@
-# React + Vite
+# Missão React
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Projeto desenvolvido durante meus estudos de Front-end,
+com foco na criação de componentes reutilizáveis utilizando React.
 
-Currently, two official plugins are available:
+## Sobre o projeto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Desenvolvi uma página de apresentação de serviços,
+utilizando componentes React e propriedades (Props)
+para organizar e reutilizar elementos da interface.
 
-## React Compiler
+## Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Exibição de serviços em cards.
+- Componentes reutilizáveis.
+- Passagem de informações através de Props.
+- Organização da estrutura do projeto.
 
-## Expanding the Oxlint configuration
+## Tecnologias utilizadas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Git e GitHub
+
+## Aprendizados
+
+- Criação de componentes funcionais.
+- Importação e exportação de componentes.
+- Utilização de Props.
+- Estruturação de elementos JSX.
+- Organização de um projeto React.
+
+## Autor
+
+Jefferson
+
+GitHub: https://github.com/jeffersonmkteua-source
